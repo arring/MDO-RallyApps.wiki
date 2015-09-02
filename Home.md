@@ -24,12 +24,6 @@ Another way of thinking about it is: __"trains have a bunch of teams working on 
 - Team Report:
 [code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Team%20Report.html),
 [wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Team-Report)
-- Risks and Deps Tracking
-[code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Risks%20and%20Deps%20Tracking.html),
-[wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Risks-and-Deps-Tracking)
-- Risk Swimlanes
-[code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Risk%20Swimlanes.html),
-[wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Risk-Swimlanes)
 - Data Integrity Dashboard _(use Vertical mode)_:
 [code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Data%20Integrity%20Dashboard.html),
 [wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Data-Integrity-Dashboard)
@@ -38,12 +32,31 @@ Another way of thinking about it is: __"trains have a bunch of teams working on 
 - ART Commit Matrix:
 [code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/ART%20Commit%20Matrix.html),
 [wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-ART-Commit-Matrix)
+- Team Report:
+[code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Team%20Report.html),
+[wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Team-Report)
 - Risks and Deps Tracking
 [code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Risks%20and%20Deps%20Tracking.html),
 [wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Risks-and-Deps-Tracking)
+- Risk Swimlanes
+[code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Risk%20Swimlanes.html),
+[wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Risk-Swimlanes)
 - Data Integrity Dashboard:
 [code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Data%20Integrity%20Dashboard.html),
 [wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Data-Integrity-Dashboard)
+- ScrumGroup CFD Charts:
+[code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/ScrumGroup%20CFD%20Charts.html),
+[wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-ScrumGroup-CFD-Charts)
+- Functional CFD Charts:
+[code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Functional%20CFD%20Charts.html),
+[wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Functional-CFD-Charts)
+- PortfolioItem CFD Charts:
+[code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/PortfolioItem%20CFD%20Charts.html),
+[wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-PortfolioItem-CFD-Charts)
+- Portfolio Navigator 
+[hierarchy code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Portfolio%20Hierarchy.html),
+[chart/grid code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Portfolio%20Chart%20And%20Grid.html),
+[wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Portfolio-Navigator)
 
 ### Release Retrospective Apps
 - Train Performance Dashboard:
