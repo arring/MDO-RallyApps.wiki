@@ -2,6 +2,27 @@
 All the apps are in the `src/` folder, and all the generated output files are in the `dist/` folder and the test apps are in the `test/` folder. You can go edit and add apps to the src as long as they follow the conventions of the other apps. Do NOT `npm install` stuff for your apps, instead, if you need devDependencies for your app,
 install them in the root directory
 
+### Coding Conventions
+- Directories must be `CamelCasedWithALeadingCapitalLetter`
+- files must be `words-with-hyphens.html`
+- reusable components:
+  - go in the `lib/` folder
+  - have public methods that do NOT start with an underscore
+  - have private methods that do start with an underscore
+- apps that should work with any workspace should go in `src/WorkspaceGenericApps/`
+  - this means that you cannot make any assumptions about the workspace structure
+    - this refers to portfolioItemTypes, ScheduleStates, Horizontals, Trains, etc...
+- all apps: 
+  - should extend from `Intel.lib.IntelRallyApp` instead of `Rally.app.App`
+  - should have all methods NOT start with an underscore
+
+### Branching and Release Pattern
+`master` branch has all stable apps in the `dist/` folder. There should be a new `git tag` and release every quarter. __It is imperative that master branch only has apps that do not have bugs__.
+
+When we roll out the new release of intel apps each quarter, we first merge master with all stable development branches and then run `npm run build`. Then we `git tag <next version>` and then update all the READMEs and Wiki pages.
+
+You should branch off of `master` and only merge back with master branch when your app is ready for production and has no bugs. When you merge your branch back with `master`, you need to run `npm run build` before you `git push origin master`, and then update the wiki for your app, following the same pattern for the wiki in the other apps.
+
 ### Root-Level Directory Commands
 - To install: (must have git, npm, and node in PATH)
 
@@ -17,13 +38,13 @@ install them in the root directory
 
 There are a few reasons why it is easier to develop some apps in rally using the copy/paste method instead of developing locally:
 
-- Rally.environment is not set. You can't do Rally.env.Environment.getContext() or get the current user, project, workspace etc.
+- `Rally.environment` is not set. You can't do `Rally.env.Environment.getContext()` or get the current user, project, workspace etc.
 - CORS, cookies, and iframes: we have no access to Rally's auth cookies when pointed
 	at localhost, or using the `file:///` protocol so we use JSONP for the "Posting" to Rally.
 	This doesn't work for updating Dependencies, Risks, or other Custom Fields that make
 	the GET request URL too long for JSONP. (The POST data gets put in the URL since you 
 	cant make a JSONP GET with a request body.
-- Hangman Tokens: Rally's server needs to render the __PROJECT_OID__ and other hangman
+- Hangman Tokens: Rally's server needs to render the `__PROJECT_OID__` and other hangman
 	variables you have in your code. 
 - `rab run` doesn't work when you have `../../<rest of path>` in your config.json file because it ignores the `../../` -- one way around this is to open `App-Debug.html`
 	- _Workaround_: using the `file:///` protocol in your browser, which uses the relative links correctly.
@@ -52,25 +73,6 @@ There are a few reasons why it is easier to develop some apps in rally using the
 I eventually settled on writing custom app tests for a few things in the `test/` folder. This seemed to be the best way to test individual components, or interfaces or whatever.
 
 The fastest way to test the actual apps is by creating custom apps that are __Private__, which means you don't share them with any projects. Then you mess around with the app and come up with all use situations and test them manually. I mean, come on, how do you automate testing for a platform that requires authentication and places you apps in IFRAMES, and is super slow? You cant. Manually testing FTW.
-
-### Coding Conventions
-- Directories must be `CamelCasedWithALeadingCapitalLetter`
-- files must be `words-with-hyphens.html`
-- reusable components:
-  - go in the `lib/` folder
-  - have public methods that do NOT start with an underscore
-  - have private methods that do start with an underscore
-- apps that should work with any workspace should go in `src/WorkspaceGenericApps/`
-  - this means that you cannot make any assumptions about the workspace structure
-    - this refers to portfolioItemTypes, ScheduleStates, Horizontals, Trains, etc...
-- all apps: 
-  - should extend from `Intel.lib.IntelRallyApp` instead of `Rally.app.App`
-  - should have all methods NOT start with an underscore
-
-### Branching and Release Pattern
-`master` branch has all stable apps in the `dist/` folder. There should be a new `git tag` and release every quarter. __It is imperative that master branch only has apps that do not have bugs__.
-
-When we roll out the new release of intel apps each quarter, we first merge master with all stable dev branches and then run `npm run build`. Then we `git tag <next version>` and then update all the READMEs and Wiki pages
 
 ### Note on permissions
 Many errors occur due to lack of proper permissions to edit projects. You need to be a workspace admin to edit the workspace configuration app. You need to have editor privileges to any project you want to edit. Make sure to communicate these permission requirements in your Wiki page and READMEs for your apps.
