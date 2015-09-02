@@ -11,4 +11,4 @@ _[Link To Code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/di
 ###Description
 ![app image](https://github.com/arring/MDO-RallyApps/blob/wiki-images/Rally%20App%20snapshots/Risk%20Master%20Editor.PNG)
 
-This app is used to manually edit/delete the Risks stored in the UserStories on the storage project specified in the [Workspace Configuration app](https://github.com/arring/MDO-RallyApps/wiki/App:-Workspace-Configuration). The Risk values are obfuscated in the UserStories, so this app allows the workspace admin to view/edit/delete the un-obfuscated JSON values for the risks.
+This app is used to manually edit/delete the `Risks` stored in the `User Stories` on the storage project specified in the [Workspace Configuration app](https://github.com/arring/MDO-RallyApps/wiki/App:-Workspace-Configuration). The `Risk` values are obfuscated in the `User Stories`, so this app allows the Workspace admin to view/edit/delete the un-obfuscated JSON values for the `Risks`.
