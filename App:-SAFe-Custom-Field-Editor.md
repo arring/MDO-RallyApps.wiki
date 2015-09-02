@@ -10,6 +10,5 @@ _[Link To Code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/di
 - __Private App__: Workspace Admins must create a non-shared app for this.
 
 ###Description
+This app is used to manually edit/delete any malformed or incorrect data in the custom fields used in the SAFe apps. It allows the Workspace admin to manually edit/delete the raw JSON objects which are obfuscated and stored in the Rally Preferences.
 ![app image](https://github.com/arring/MDO-RallyApps/blob/wiki-images/Rally%20App%20snapshots/SAFe%20Custom%20Field%20Editor.PNG)
-
-This app is used to manually edit/delete any malformed or incorrect data in the custom fields used in the SAFe apps. It allows the workspace admin to manually edit/delete the raw JSON objects which are obfuscated and stored in the Rally Preferences.
