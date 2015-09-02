@@ -65,11 +65,16 @@ There are a few reasons why it is easier to develop some apps in rally using the
 ### Lookback API Notes
 
 - When doing Lookback queries for stories, you almost always want just the child stories, so you should add to the find field: `Children: null`. If you have `Release: <releaseOID>` already in the find, you dont need to worry about it, since only leaf stories can be tied to a Release.
--Best Practice
-	 * Use as big of pagesize as possible (20000 for lookback).
-* 	Use parallelLoader instead of built in snapshot stores: it is faster.
-* 	Use compress:true, it is always faster.
-* 	Avoid using $in $and, $or, _ProjectHierarchy and _ItemHierarchy in your queries as much as possible, they slow the query down a ton. Instead, it is much faster to get the Releases or Projects from WSAPI beforehand and then send a request for each of them (can be order of magnitude faster). 
+
+**Best Practice:**
+
+* Use as big of pagesize as possible (20000 for lookback).
+* Use parallelLoader instead of built in snapshot stores: it is faster.
+* Use compress:true, it is always faster.
+* Avoid using $in $and, $or, _ProjectHierarchy and _ItemHierarchy in your queries as much as possible, they slow the query down a ton. Instead, it is much faster to get the Releases or Projects from WSAPI beforehand and then send a request for each of them (can be order of magnitude faster). 
+	- Also using _ProjectHierarchy and _ItemHierarchy can end up giving you permission errors, unless you use removeUnauthorizedSnapshots:true. But using this method is recommended aginst anyways. So I can’t think of a good scenario when you would want to use these 2.
+	- Think of the queries this way: better to make many simple queries than 1 really complex query.
+
 
 
 ### Testing Notes
