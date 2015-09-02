@@ -68,14 +68,12 @@ There are a few reasons why it is easier to develop some apps in rally using the
 
 **Best Practice:**
 
-* Use as big of pagesize as possible (20000 for lookback).
-* Use parallelLoader instead of built in snapshot stores: it is faster.
-* Use compress:true, it is always faster.
-* Avoid using $in $and, $or, _ProjectHierarchy and _ItemHierarchy in your queries as much as possible, they slow the query down a ton. Instead, it is much faster to get the Releases or Projects from WSAPI beforehand and then send a request for each of them (can be order of magnitude faster). 
-	- Also using _ProjectHierarchy and _ItemHierarchy can end up giving you permission errors, unless you use removeUnauthorizedSnapshots:true. But using this method is recommended aginst anyways. So I can’t think of a good scenario when you would want to use these 2.
+* Use as big of `pagesize `as possible (20000 for lookback).
+* Use `parallelLoader `instead of built in snapshot stores: it is faster.
+* Use `compress:true`, it is always faster.
+* Avoid using `$in $and, $or,` `_ProjectHierarchy `and `_ItemHierarchy` in your queries as much as possible, they slow the query down a ton. Instead, it is much faster to get the `Releases `or `Projects `from `WSAPI `beforehand and then send a request for each of them (can be order of magnitude faster). 
+	- Also using `_ProjectHierarchy `and `_ItemHierarchy `can end up giving you permission errors, unless you use `removeUnauthorizedSnapshots:true`. But using this method is recommended against anyways. So I can’t think of a good scenario when you would want to use these 2.
 	- Think of the queries this way: better to make many simple queries than 1 really complex query.
-
-
 
 ### Testing Notes
 - I tried to mess with selenium, but that was way too much work.
