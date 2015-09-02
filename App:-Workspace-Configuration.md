@@ -2,7 +2,7 @@
 _[Link To Code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Workspace%20Configuration.html)_
 
 ###Prerequisites
-- Workspace Admins must create a non-shared app for this.
+- __Private App__: Workspace Admins must create a non-shared app for this.
 
 ###Description
 ![Snapshot of App](https://github.com/arring/MDO-RallyApps/blob/wiki-images/Rally%20App%20snapshots/Workspace%20Configuration.PNG)
