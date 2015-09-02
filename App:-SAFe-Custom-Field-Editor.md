@@ -4,9 +4,9 @@ _[Link To Code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/di
 ###Prerequisites
 - __Workspace Configuration__: A workspace admin needs to first add the [Workspace Configuration app](https://github.com/arring/MDO-RallyApps/wiki/App:-Workspace-Configuration) and configure all the required fields.
 - __Add Custom Fields__:
-  - c_MoSCoW on the lowest PortfolioItem (type: String)
-  - c_TeamCommits on the lowest PortfolioItem, (type: Text)
-  - c_Dependencies on HierarchicalRequirement, (type: Text)
+  - `c_MoSCoW(String)` on the lowest `PortfolioItem`
+  - `c_TeamCommits(Text)` on the lowest `PortfolioItem`
+  - `c_Dependencies(Text)` on `HierarchicalRequirement`
 - __Private App__: Workspace Admins must create a non-shared app for this.
 
 ###Description
