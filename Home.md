@@ -45,8 +45,8 @@ Another way of thinking about it is: __"trains have a bunch of teams working on 
 [code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Data%20Integrity%20Dashboard.html),
 [wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Data-Integrity-Dashboard)
 - ScrumGroup CFD Charts:
-[code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/ScrumGroup%20CFD%20Charts.html),
-[wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-ScrumGroup-CFD-Charts)
+[code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Scrum%20Group%20CFD%20Charts.html),
+[wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Scrum-Group-CFD-Charts)
 - Functional CFD Charts:
 [code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Functional%20CFD%20Charts.html),
 [wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Functional-CFD-Charts)
@@ -63,8 +63,8 @@ Another way of thinking about it is: __"trains have a bunch of teams working on 
 [code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Train%20Performance%20Dashboard.html),
 [wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Train-Performance-Dashboard)
 - ScrumGroup CFD Charts:
-[code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/ScrumGroup%20CFD%20Charts.html),
-[wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-ScrumGroup-CFD-Charts)
+[code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Scrum%20Group%20CFD%20Charts.html),
+[wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Scrum-Group-CFD-Charts)
 - Functional CFD Charts:
 [code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/Functional%20CFD%20Charts.html),
 [wiki](https://github.com/arring/MDO-RallyApps/wiki/App:-Functional-CFD-Charts)
