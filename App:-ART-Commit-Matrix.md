@@ -1,4 +1,13 @@
 ## ART Commit Matrix
+_[Link To Code](https://raw.githubusercontent.com/arring/MDO-RallyApps/master/dist/ART%20Commit%20Matrix.html)_
+
+###Prerequisites
+- __Workspace Configuration__: A workspace admin needs to first add the [Workspace Configuration app](https://github.com/arring/MDO-RallyApps/wiki/App:-Workspace-Configuration) and configure all the required fields.
+
+- __Share the custom App with the Scrum Group Project Records__: For example, if you have a Train project called "Train A", whose portfolio items live in "Train A Portfolio", you only need to share the app with "Train A" project. Then scope to "Train A" to view this app.
+
+- __Permissions__: You should give all people on scrums that contribute to the portfolio items, editor access to the portfolio item projects. You should also give the Chief Engineers editor access to the portfolio item projects
+
 ###Use for Release Planning
 ![Release Planning Mode](https://github.com/arring/MDO-RallyApps/blob/wiki-images/Rally%20App%20snapshots/ART%20Commit%20Matrix.PNG)
 
@@ -18,6 +27,3 @@ The Trains' Chief Engineers should disposition the MoSCow of the Portfolio Items
 The % Done view allows the Chief Engineer to track the progress of the scrums contributing to their portfolio items, and see if they are on track to get their work done before the end of the release.
 
 The color coding algorithm follows Rally's [Coloring Algorithm](https://help.rallydev.com/track-portfolio-items#coloralg).
-
-###Permissions
-You should give all people on scrums that contribute to the portfolio items, editor access to the portfolio item projects. You should also give the Chief Engineers editor access to the portfolio item projects
